@@ -22,6 +22,7 @@
             else
             {
                 charge = hours * 2;
+                charge = charge + 2;
             }
             Console.WriteLine(charge);
 
